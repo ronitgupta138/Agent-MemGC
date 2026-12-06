@@ -1,5 +1,6 @@
 //! agent-memgc: High-performance linter, cache-layout optimizer, and generational garbage collector for AI agent instruction files.
 
+pub mod budget;
 pub mod cli;
 pub mod domain;
 pub mod engine;
